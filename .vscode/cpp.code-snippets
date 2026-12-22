@@ -1571,5 +1571,157 @@
             "$0"
         ],
         "description": "最大流・二部マッチング（mainの上）"
+    },
+    "Type vint": {
+        "scope": "cpp",
+        "prefix": "vint",
+        "body": [
+            "vector<int> ${1:a}${2:(n)};$0"
+        ],
+        "description": "intの配列（mainの中）\n\nできること: 整数をn個まとめて入れられる\n\n得られるもの: a[0]〜a[n-1]。最初は全部0"
+    },
+    "Type vll": {
+        "scope": "cpp",
+        "prefix": "vll",
+        "body": [
+            "vector<ll> ${1:a}${2:(n)};$0"
+        ],
+        "description": "llの配列（mainの中）\n\nできること: 大きい整数（約21億を超える数）をn個まとめて入れられる\n\n得られるもの: a[0]〜a[n-1]。最初は全部0"
+    },
+    "Type vstr": {
+        "scope": "cpp",
+        "prefix": "vstr",
+        "body": [
+            "vector<string> ${1:s}${2:(n)};$0"
+        ],
+        "description": "文字列の配列（mainの中）\n\nできること: 文字列をn個まとめて入れられる\n\n得られるもの: s[0]〜s[n-1]。最初は全部空"
+    },
+    "Type vchar": {
+        "scope": "cpp",
+        "prefix": "vchar",
+        "body": [
+            "vector<char> ${1:c}${2:(n)};$0"
+        ],
+        "description": "文字の配列（mainの中）\n\nできること: 1文字をn個まとめて入れられる\n\n得られるもの: c[0]〜c[n-1]"
+    },
+    "Type vbool": {
+        "scope": "cpp",
+        "prefix": "vbool",
+        "body": [
+            "vector<bool> ${1:seen}${2:(n, false)};$0"
+        ],
+        "description": "true/falseの配列（mainの中）\n\nできること: 「もう見た」などの印をn個付けられる\n\n得られるもの: seen[0]〜seen[n-1]。最初は全部false"
+    },
+    "Type vdouble": {
+        "scope": "cpp",
+        "prefix": "vdouble",
+        "body": [
+            "vector<double> ${1:a}${2:(n)};$0"
+        ],
+        "description": "小数の配列（mainの中）\n\nできること: 小数をn個まとめて入れられる\n\n得られるもの: a[0]〜a[n-1]。最初は全部0"
+    },
+    "Type vvint": {
+        "scope": "cpp",
+        "prefix": "vvint",
+        "body": [
+            "vector<vector<int>> ${1:a}(${2:H}, vector<int>(${3:W}));$0"
+        ],
+        "description": "intの二次元配列（表）（mainの中）\n\nできること: 縦H行、横W列の整数の表を作れる\n\n得られるもの: a[i][j]がi行j列の値。最初は全部0"
+    },
+    "Type vvll": {
+        "scope": "cpp",
+        "prefix": "vvll",
+        "body": [
+            "vector<vector<ll>> ${1:a}(${2:H}, vector<ll>(${3:W}));$0"
+        ],
+        "description": "llの二次元配列（表）（mainの中）\n\nできること: 縦H行、横W列の大きい整数の表を作れる\n\n得られるもの: a[i][j]がi行j列の値。最初は全部0"
+    },
+    "Type vvchar": {
+        "scope": "cpp",
+        "prefix": "vvchar",
+        "body": [
+            "vector<vector<char>> ${1:g}(${2:H}, vector<char>(${3:W}));$0"
+        ],
+        "description": "文字の二次元配列（表）（mainの中）\n\nできること: 縦H行、横W列の文字の表を作れる\n\n得られるもの: g[i][j]がi行j列の文字"
+    },
+    "Type pint": {
+        "scope": "cpp",
+        "prefix": "pint",
+        "body": [
+            "pair<int, int> ${1:p};$0"
+        ],
+        "description": "intの組（mainの中）\n\nできること: 2つの整数を1つにまとめられる\n\n得られるもの: p.firstが1つ目、p.secondが2つ目"
+    },
+    "Type pll": {
+        "scope": "cpp",
+        "prefix": "pll",
+        "body": [
+            "pair<ll, ll> ${1:p};$0"
+        ],
+        "description": "llの組（mainの中）\n\nできること: 2つの大きい整数を1つにまとめられる\n\n得られるもの: p.firstが1つ目、p.secondが2つ目"
+    },
+    "Type vpint": {
+        "scope": "cpp",
+        "prefix": "vpint",
+        "body": [
+            "vector<pair<int, int>> ${1:v}${2:(n)};$0"
+        ],
+        "description": "組の配列（int）（mainの中）\n\nできること: 2つ1組の整数をn個入れられる。並べ替えると1つ目の小さい順になる\n\n得られるもの: v[i].firstとv[i].second"
+    },
+    "Type vpll": {
+        "scope": "cpp",
+        "prefix": "vpll",
+        "body": [
+            "vector<pair<ll, ll>> ${1:v}${2:(n)};$0"
+        ],
+        "description": "組の配列（ll）（mainの中）\n\nできること: 2つ1組の大きい整数をn個入れられる。並べ替えると1つ目の小さい順になる\n\n得られるもの: v[i].firstとv[i].second"
+    },
+    "Type mint": {
+        "scope": "cpp",
+        "prefix": "mint",
+        "body": [
+            "map<int, int> ${1:mp};$0"
+        ],
+        "description": "整数→整数の対応表（mainの中）\n\nできること: 整数ごとに、個数などの値を覚えられる\n\n得られるもの: mp[x]がxに対応する値。初めて使うxは0"
+    },
+    "Type mstr": {
+        "scope": "cpp",
+        "prefix": "mstr",
+        "body": [
+            "map<string, int> ${1:mp};$0"
+        ],
+        "description": "文字列→整数の対応表（mainの中）\n\nできること: 名前ごとに、個数などの値を覚えられる\n\n得られるもの: mp[\"abc\"]がabcに対応する値。初めて使う名前は0"
+    },
+    "Type sint": {
+        "scope": "cpp",
+        "prefix": "sint",
+        "body": [
+            "set<int> ${1:st};$0"
+        ],
+        "description": "整数の集合（mainの中）\n\nできること: 重複をなくして、小さい順に持てる\n\n得られるもの: st.count(x)が1なら入っている。st.size()が種類の数"
+    },
+    "Type sstr": {
+        "scope": "cpp",
+        "prefix": "sstr",
+        "body": [
+            "set<string> ${1:st};$0"
+        ],
+        "description": "文字列の集合（mainの中）\n\nできること: 重複をなくして、辞書順に持てる\n\n得られるもの: st.count(s)が1なら入っている。st.size()が種類の数"
+    },
+    "Type pqmax": {
+        "scope": "cpp",
+        "prefix": "pqmax",
+        "body": [
+            "priority_queue<${1:ll}> ${2:pq};$0"
+        ],
+        "description": "大きい順に取り出す入れ物（mainの中）\n\nできること: いつでも一番大きい数を取り出せる\n\n得られるもの: pq.top()が一番大きい数"
+    },
+    "Type pqmin": {
+        "scope": "cpp",
+        "prefix": "pqmin",
+        "body": [
+            "priority_queue<${1:ll}, vector<${1:ll}>, greater<${1:ll}>> ${2:pq};$0"
+        ],
+        "description": "小さい順に取り出す入れ物（mainの中）\n\nできること: いつでも一番小さい数を取り出せる\n\n得られるもの: pq.top()が一番小さい数"
     }
 }
