@@ -7,7 +7,7 @@
 | ファイル | 中身 |
 |---|---|
 | `解法樹形図.html` | 樹形図。解法ごとの解説・C++のコード・過去のABCの例題 |
-| `.vscode/cpp.code-snippets` | VS Code用のスニペット91個 |
+| `.vscode/cpp.code-snippets` | VS Code用のスニペット92個 |
 | `template.cpp` | 新しい問題を始めるときのひな形 |
 | `解法ブランチ.md` | 解法の探し方と、解いた問題のメモ |
 
